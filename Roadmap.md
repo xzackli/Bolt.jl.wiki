@@ -1,7 +1,7 @@
 
 ## Physical Features
 * reionization model
-* integrate recfast wrapper / BBN from Cosmology.jl
+* integrate recfast wrapper / BBN from Cosmology.jl, need to wrap some finite difference-based forward-diff handling
 * relativistic neutrinos
 * synchronous gauge?
 * massive neutrinos
